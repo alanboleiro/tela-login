@@ -1,0 +1,117 @@
+.Container {
+  min-width: 420px;
+  border: 1px solid red;
+  padding: 10px 15px 20px 15px;
+  margin-top: -50px;
+  background-color: rgba(255, 255, 255, 0.422);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  color: #7c4444;
+}
+
+.ContainerFlex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.Container h1 {
+  text-align: center;
+  margin: 10px 0 15px 0;
+}
+
+.Input-email,
+.Input-password {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.Form-container input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 40px;
+  font-size: 15px;
+  border: 1px solid red;
+  outline: none;
+  color: #7c4444;
+}
+
+.Input-email p,
+.Input-password p {
+  position: absolute;
+  right: 15px;
+}
+
+.Input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Btn-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Btn-submit button {
+  padding: 10px 30px;
+  cursor: pointer;
+  border: 1px solid red;
+  color: #7c4444;
+  background-color: #fff;
+  border-radius: 40px;
+  font-size: 15px;
+  transition: all 0.3s;
+  margin-top: 8px;
+}
+
+.Btn-submit button:hover {
+  background-color: #f4f4f4;
+}
+
+.Register {
+  margin: 10px 0;
+}
+
+.Remember-password {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 15px;
+}
+
+.Password-reload a,
+.Register a {
+  text-decoration: none;
+  color: #000;
+}
+
+.Password-reload a:hover,
+.Register a:hover {
+  text-decoration: underline;
+}
+
+.Input-check input {
+  cursor: pointer;
+}
+
+.Password-reload {
+  margin-top: 5px;
+}
+
+.Hidden {
+  color: rgb(1, 123, 1);
+}
+
+.Hidden p {
+  white-space: pre-line;
+}
+
+@media screen and (max-width: 500px) {
+  .Container {
+    min-width: 350px;
+  }
+}
